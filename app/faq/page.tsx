@@ -28,7 +28,7 @@ const groups: { title: string; items: [string, string][] }[] = [
     ["Do you upload or keep my files?", "No. Recovered files are saved from your drive straight to your other drive. Nothing is copied to us."],
   ]},
   { title: "Software", items: [
-    ["Do you offer recovery software?", "Yes. If you prefer to do the recovery yourself, you can get the professional tools we work with, including R-Studio, Stellar Phoenix, Parted Magic, Paladin and EaseUS Partition Master, for $5 a day. Tell us what happened and which system you use, and we'll recommend the right one first."],
+    ["Do you offer recovery software?", "Yes. If you prefer to do the recovery yourself, you can get the professional tools we work with, including R-Studio, Stellar Phoenix, Parted Magic, Paladin and EaseUS Partition Master. Tell us what happened and which system you use, and we'll recommend the right one first."],
     ["Should I buy software or book a remote session?", "Software suits simple cases, such as recently deleted files or a quick-formatted USB stick, when you're comfortable following instructions. A remote session is the better choice when the data is important, the drive shows as RAW, a partition is missing, or you've already tried a tool without success."],
     ["Where should I install recovery software?", "Never on the drive you lost files from. Installing there can overwrite the very files you want back. Install it on a different drive, and save recovered files to a different drive too."],
   ]},

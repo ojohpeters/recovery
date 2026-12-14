@@ -8,7 +8,7 @@ import { primaryTelegram, site, SOFTWARE_HELLO, whatsapp } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Recovery software",
-  description: "Professional data recovery software for $5 a day: R-Studio, Stellar Phoenix, Parted Magic, Paladin, EaseUS Partition Master and more.",
+  description: "Professional data recovery software: R-Studio, Stellar Phoenix, Parted Magic, Paladin, EaseUS Partition Master and more.",
 };
 
 const wa = whatsapp(site.lines[0].digits, SOFTWARE_HELLO);
@@ -24,7 +24,7 @@ const tools: { icon: string; name: string; kind: string; text: string; tags: str
 const steps: [string, string][] = [
   ["Tell us the problem", "What device, what happened, and which computer you'll use. A screenshot of the error helps."],
   ["We recommend the tool", "We tell you which software fits your case, and say so if software alone won't be enough."],
-  ["You get access", "Pay for the days you need and we get you set up."],
+  ["You get your software", "Once you've decided, we get you set up and ready to start."],
 ];
 
 const diy = ["Files deleted recently", "A quick-formatted USB stick or memory card", "You're comfortable following technical steps", "You have a second drive to recover onto"];
@@ -33,16 +33,16 @@ const remote = ["The data is important and you get one chance", "The drive shows
 export default function Software() {
   return (
     <>
-      <PageHero eyebrow="Recovery software" title="Professional recovery software, by the day." lead="Want to run the recovery yourself? Get the same professional tools we work with, without buying a full licence you'll use once." />
+      <PageHero eyebrow="Recovery software" title="Professional recovery software, matched to your problem." lead="Want to run the recovery yourself? Get the same professional tools we work with, and help choosing the right one first." />
 
       <Section>
         <div className="grid gap-4 lg:grid-cols-3">
           <Reveal className="lg:row-span-2">
             <div className="card navy-panel on-dark flex h-full flex-col justify-between gap-8 p-7">
               <div>
-                <span className="eyebrow">Pricing</span>
-                <div className="mt-5 flex items-end gap-2"><span className="text-6xl font-semibold tracking-tighter">$5</span><span className="pb-2 text-lg text-muted">per day</span></div>
-                <p className="mt-4 leading-relaxed text-muted">Pay only for the days you need. Most simple recoveries are done in one.</p>
+                <span className="eyebrow">Do it yourself</span>
+                <h2 className="mt-5 text-3xl font-semibold tracking-tight">The tools we use, in your hands.</h2>
+                <p className="mt-4 leading-relaxed text-muted">Message us for availability and a price for the software you need.</p>
                 <ul className="mt-6 grid gap-3 text-sm text-muted">
                   {["We help you pick the right tool first", "Guidance on installing it safely", "Switch to a remote session if you get stuck"].map((t) => (
                     <li key={t} className="flex gap-3"><Icon name="check" className="mt-0.5 h-4 w-4 flex-none text-ink" />{t}</li>
@@ -85,7 +85,7 @@ export default function Software() {
       </Section>
 
       <Section tone="alt">
-        <SectionHead eyebrow="How it works" title="Three steps, and you only pay for what will work." />
+        <SectionHead eyebrow="How it works" title="Three steps, and you only get what will work." />
         <ol className="grid gap-4 md:grid-cols-3">
           {steps.map(([title, text], i) => (
             <li key={title}><Reveal delay={i * 0.07} className="h-full">

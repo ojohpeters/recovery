@@ -112,7 +112,7 @@ export default function Home() {
             <div>
               <span className="eyebrow">Recovery software</span>
               <h2 className="h-section mt-4">Rather do it yourself? Use our tools.</h2>
-              <p className="lead mt-5">Get the professional recovery software we work with, for $5 a day. Tell us the problem first and we&apos;ll point you to the tool that fits.</p>
+              <p className="lead mt-5">Get the professional recovery software we work with. Tell us the problem first and we&apos;ll point you to the tool that fits.</p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <Link href="/software" className="btn btn-primary">See the software<Icon name="arrow" /></Link>
               </div>
