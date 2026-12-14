@@ -19,16 +19,16 @@ export function Header() {
   }, []);
 
   return (
-    <header className={`sticky top-0 z-50 border-b transition-colors duration-300 ${scrolled || open ? "border-line bg-bg/80 backdrop-blur-xl" : "border-transparent"}`}>
+    <header className={`sticky top-0 z-50 border-b transition-colors duration-300 ${scrolled || open ? "border-line bg-bg/85 backdrop-blur-xl" : "border-transparent"}`}>
       <div className="container-x flex h-16 items-center justify-between gap-6">
-        <Link href="/" className="flex items-center gap-2.5 whitespace-nowrap text-[1.05rem] font-semibold tracking-tight" onClick={() => setOpen(false)}>
+        <Link href="/" className="flex items-center gap-2.5 whitespace-nowrap text-[1.2rem] font-semibold tracking-tight" onClick={() => setOpen(false)}>
           <Logo className="h-8 w-8" />
           {site.name}
         </Link>
         <nav aria-label="Main" className="hidden items-center gap-1 md:flex">
           {site.nav.map((n) => (
             <Link key={n.href} href={n.href} aria-current={pathname === n.href ? "page" : undefined}
-              className={`rounded-lg px-3 py-2 text-sm transition-colors hover:text-white ${pathname === n.href ? "text-white" : "text-muted"}`}>
+              className={`rounded-lg px-3 py-2 text-sm transition-colors hover:text-ink ${pathname === n.href ? "text-ink" : "text-muted"}`}>
               {n.label}
             </Link>
           ))}
@@ -43,7 +43,7 @@ export function Header() {
       {open && (
         <nav id="mobile-nav" aria-label="Mobile" className="container-x flex flex-col gap-1 pb-5 md:hidden">
           {site.nav.map((n) => (
-            <Link key={n.href} href={n.href} onClick={() => setOpen(false)} className={`rounded-lg px-3 py-3 text-base ${pathname === n.href ? "bg-white/5 text-white" : "text-muted"}`}>
+            <Link key={n.href} href={n.href} onClick={() => setOpen(false)} className={`rounded-lg px-3 py-3 text-base ${pathname === n.href ? "bg-ink/5 text-ink" : "text-muted"}`}>
               {n.label}
             </Link>
           ))}

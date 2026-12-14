@@ -73,8 +73,8 @@ export function ContactForm() {
           <legend className={label}>Send to</legend>
           <div className="flex flex-wrap gap-2.5">
             {site.lines.map((l) => (
-              <label key={l.digits} className={`flex cursor-pointer items-center gap-2.5 rounded-xl border px-4 py-3 font-mono text-sm transition-colors ${line === l.digits ? "border-brand bg-brand/10 text-white" : "border-line text-muted"}`}>
-                <input type="radio" name="line" className="accent-[#4f8cff]" checked={line === l.digits} onChange={() => setLine(l.digits)} />
+              <label key={l.digits} className={`flex cursor-pointer items-center gap-2.5 rounded-xl border px-4 py-3 font-mono text-sm transition-colors ${line === l.digits ? "border-brand bg-brand/10 text-ink" : "border-line text-muted"}`}>
+                <input type="radio" name="line" className="accent-[#1d4ed8]" checked={line === l.digits} onChange={() => setLine(l.digits)} />
                 {l.display}
               </label>
             ))}

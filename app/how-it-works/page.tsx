@@ -25,10 +25,10 @@ export default function HowItWorks() {
       <PageHero eyebrow="How it works" title="A recovery session, from first message to files back." lead="Everything happens over a chat and a remote connection that you start and you can end. Here is the whole process." />
       <Section>
         <ol className="relative mx-auto max-w-3xl">
-          <span className="absolute bottom-6 left-[1.35rem] top-6 w-px bg-gradient-to-b from-violet via-brand to-cyan opacity-60" aria-hidden="true" />
+          <span className="absolute bottom-6 left-[1.35rem] top-6 w-px bg-line" aria-hidden="true" />
           {steps.map(([title, text], i) => (
-            <li key={title} className="relative pb-10 pl-16 last:pb-0"><Reveal>
-              <span className="absolute left-0 top-0 grid h-11 w-11 place-items-center rounded-xl bg-gradient-to-br from-violet to-brand font-mono text-sm font-semibold text-white shadow-[0_8px_24px_-6px_rgba(122,92,255,.9)]">{i + 1}</span>
+            <li key={title} className="relative pb-7 pl-16 last:pb-0"><Reveal>
+              <span className="absolute left-0 top-0 grid h-11 w-11 place-items-center rounded-xl border border-[#d3defa] bg-[#eaf0fe] font-mono text-sm font-semibold text-brand">{i + 1}</span>
               <h2 className="pt-1.5 text-xl font-semibold tracking-tight">{title}</h2>
               <p className="mt-2 leading-relaxed text-muted">{text}</p>
             </Reveal></li>

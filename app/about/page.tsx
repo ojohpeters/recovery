@@ -32,7 +32,7 @@ export default function About() {
           <FeatureCard icon="tag" title="Clear cost up front" delay={0.12}>You get a quote before work begins, and you decide.</FeatureCard>
         </div>
       </Section>
-      <div className="pt-20 md:pt-28"><Cta title="Let's see what we can bring back." /></div>
+      <div className="pt-12 md:pt-16"><Cta title="Let's see what we can bring back." /></div>
     </>
   );
 }

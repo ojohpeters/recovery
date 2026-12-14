@@ -8,9 +8,9 @@ const N = 6;
 const GAP = 0.36;
 const CYCLE = 14; // seconds for one scatter → recover loop
 
-const C_INTACT = new THREE.Color("#5046e5");
-const C_LOST = new THREE.Color("#ff7a3d");
-const C_FOUND = new THREE.Color("#2fe6ff");
+const C_INTACT = new THREE.Color("#c3d0e6");
+const C_LOST = new THREE.Color("#f59e0b");
+const C_FOUND = new THREE.Color("#1d4ed8");
 
 const smooth = (t: number) => t * t * (3 - 2 * t);
 const clamp01 = (t: number) => Math.min(1, Math.max(0, t));
@@ -88,7 +88,7 @@ function Blocks({ animate }: { animate: boolean }) {
     <group ref={group} rotation={[0.42, 0.7, 0]}>
       <instancedMesh ref={mesh} args={[undefined, undefined, blocks.length]}>
         <boxGeometry args={[0.29, 0.29, 0.29]} />
-        <meshStandardMaterial roughness={0.32} metalness={0.25} />
+        <meshStandardMaterial roughness={0.45} metalness={0.05} />
       </instancedMesh>
     </group>
   );
@@ -122,10 +122,10 @@ export default function DataCube() {
         eventSource={typeof document !== "undefined" ? document.body : undefined}
         eventPrefix="client"
       >
-        <ambientLight intensity={1.5} />
+        <ambientLight intensity={1.9} />
         <directionalLight position={[4, 6, 5]} intensity={3.2} />
-        <directionalLight position={[-5, -2, -3]} intensity={2.6} color="#b07bff" />
-        <pointLight position={[0, 0, 4]} intensity={14} color="#22d3ee" distance={9} />
+        <directionalLight position={[-5, -2, -3]} intensity={1.2} color="#ffffff" />
+        <pointLight position={[0, 0, 4]} intensity={4} color="#ffffff" distance={9} />
         <Blocks animate={animate} />
       </Canvas>
     </div>

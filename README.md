@@ -1,4 +1,4 @@
-# Recovery Lab
+# Recovra
 
 Marketing site for a remote data recovery service. Next.js (App Router), React, Tailwind CSS, react-three-fiber.
 

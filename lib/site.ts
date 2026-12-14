@@ -1,8 +1,8 @@
 export const site = {
-  name: "Recovery Lab",
+  name: "Recovra",
   tagline: "Remote data recovery",
   url: process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000",
-  title: "Recovery Lab | Remote data recovery from your home",
+  title: "Recovra | Remote data recovery from your home",
   description:
     "Lost files after a format, accidental delete or drive error? We recover them remotely while you watch. Your laptop, HDD, SSD, USB or memory card never leaves home. Chat with us on WhatsApp or Telegram.",
   lines: [
@@ -19,13 +19,13 @@ export const site = {
   ],
 } as const;
 
-const HELLO = "Hi Recovery Lab, I need help recovering my data.";
+const HELLO = "Hi Recovra, I need help recovering my data.";
 
 export const whatsapp = (digits: string, text: string = HELLO) =>
   `https://wa.me/${digits}?text=${encodeURIComponent(text)}`;
 export const telegram = (digits: string) => `https://t.me/+${digits}`;
 
-export const SOFTWARE_HELLO = "Hi Recovery Lab, I'm looking for recovery software.";
+export const SOFTWARE_HELLO = "Hi Recovra, I'm looking for recovery software.";
 
 export const primaryWhatsapp = whatsapp(site.lines[0].digits);
 export const primaryTelegram = telegram(site.lines[0].digits);

@@ -5,10 +5,10 @@ import { Icon } from "@/components/Icon";
 import { Reveal } from "@/components/Reveal";
 
 const facts = [
-  ["home", "100% remote", "Your device stays on your desk", "text-violet"],
+  ["home", "100% remote", "Your device stays on your desk", "text-cyan"],
   ["eye", "Fully visible", "You watch the session live", "text-cyan"],
-  ["shield", "Read-only", "We never write to the affected drive", "text-ok"],
-  ["tag", "Quote first", "You know the cost before we start", "text-pink"],
+  ["shield", "Read-only", "We never write to the affected drive", "text-cyan"],
+  ["tag", "Quote first", "You know the cost before we start", "text-cyan"],
 ];
 
 const errors = [
@@ -29,7 +29,7 @@ const devices: [string, string, string][] = [
   ["eject", "External drives", "Portable drives unplugged mid-transfer or without ejecting, now unreadable."],
 ];
 
-const software = ["Deleted file recovery", "Partition recovery", "Photo & video recovery", "File repair", "Drive cloning", "Mac recovery", "RAID & NAS", "Boot media"];
+const software = ["R-Studio", "Stellar Phoenix", "Parted Magic", "Paladin", "EaseUS Partition Master"];
 
 const steps: [string, string][] = [
   ["Message us", "Tell us on WhatsApp or Telegram what the device is and what happened."],
@@ -40,7 +40,7 @@ const steps: [string, string][] = [
 
 const layers = [
   { dot: "bg-cyan", title: "Your files", badge: "We recover", ok: true, text: "Photos, documents, videos, projects. Deleted or hidden, but often still on the disk." },
-  { dot: "bg-violet", title: "File system & partitions", badge: "We rebuild", ok: true, text: "The index that tells your computer where files live. Formatting and corruption damage this layer." },
+  { dot: "bg-brand", title: "File system & partitions", badge: "We rebuild", ok: true, text: "The index that tells your computer where files live. Formatting and corruption damage this layer." },
   { dot: "bg-bad", title: "The physical device", badge: "Not remote", ok: false, text: "Clicking, dropped, burnt, water damaged or not detected at all. That needs a hands-on lab, and we tell you so straight away." },
 ];
 
@@ -50,25 +50,25 @@ export default function Home() {
       <section className="relative overflow-hidden">
         <div className="grid-bg pointer-events-none absolute inset-0" />
         <div className="glow pointer-events-none absolute inset-0" />
-        <div className="container-x relative grid items-center gap-10 pb-16 pt-14 md:pt-20 lg:grid-cols-[1.05fr_.95fr] lg:pb-24">
+        <div className="container-x relative grid items-center gap-10 pb-10 pt-10 md:pt-12 lg:grid-cols-[1.1fr_.9fr] lg:pb-12">
           <div>
-            <span className="inline-flex items-center gap-2.5 rounded-full border border-[#4a54b0] bg-violet/15 px-3.5 py-1.5 text-xs text-white">
+            <span className="inline-flex items-center gap-2.5 rounded-full border border-line bg-[#fff] px-3.5 py-1.5 text-xs font-medium text-muted">
               <span className="h-1.5 w-1.5 rounded-full bg-ok shadow-[0_0_0_4px_rgba(52,211,153,.18)]" />
               Remote data recovery lab
             </span>
-            <h1 className="h-display mt-7">Deleted doesn&apos;t always mean <span className="gradient-text">gone.</span></h1>
-            <p className="lead mt-7 max-w-xl">We recover files from formatted, corrupted and accidentally wiped drives. Remotely, while you watch, without your laptop or drive ever leaving your home.</p>
-            <div className="mt-9 flex flex-wrap items-center gap-3">
+            <h1 className="h-display mt-6">Deleted doesn&apos;t always mean <span className="gradient-text">gone.</span></h1>
+            <p className="lead mt-6 max-w-xl">We recover files from formatted, corrupted and accidentally wiped drives. Remotely, while you watch, without your laptop or drive ever leaving your home.</p>
+            <div className="mt-8 flex flex-wrap items-center gap-3">
               <ChatButtons />
               <Link href="/how-it-works" className="btn btn-ghost max-sm:w-full">How it works<Icon name="arrow" /></Link>
             </div>
           </div>
           <HeroVisual />
         </div>
-        <div className="container-x relative pb-16">
+        <div className="container-x relative pb-12">
           <div className="grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
             {facts.map(([icon, title, text, tone]) => (
-              <div key={title} className="flex items-center gap-4 bg-surface p-5">
+              <div key={title} className="flex items-center gap-4 bg-[#fff] p-5">
                 <Icon name={icon} className={`h-6 w-6 flex-none ${tone}`} />
                 <div><div className="text-sm font-semibold">{title}</div><div className="text-xs text-muted">{text}</div></div>
               </div>
@@ -78,15 +78,15 @@ export default function Home() {
       </section>
 
       <Section tone="alt">
-        <div className="grid items-center gap-12 lg:grid-cols-2">
+        <div className="grid items-center gap-8 lg:grid-cols-2">
           <div>
             <SectionHead eyebrow="Sound familiar?" title="If your screen says one of these, we should talk." lead="These are logical errors. The drive still works, but the data on it has become invisible or unreadable. That is exactly what we fix." />
             <Reveal><Link href="/services" className="btn btn-ghost">Everything we recover<Icon name="arrow" /></Link></Reveal>
           </div>
           <Reveal delay={0.1}>
-            <div className="overflow-hidden rounded-2xl border border-line bg-bg shadow-[0_40px_80px_-40px_rgba(0,0,0,.9)]">
+            <div className="on-dark overflow-hidden rounded-2xl border border-line bg-[#0b1730] shadow-[0_30px_60px_-30px_rgba(11,23,48,.5)]">
               <div className="flex items-center gap-2 border-b border-line px-4 py-3">
-                <span className="h-2.5 w-2.5 rounded-full bg-[#2a3346]" /><span className="h-2.5 w-2.5 rounded-full bg-[#2a3346]" /><span className="h-2.5 w-2.5 rounded-full bg-[#2a3346]" />
+                <span className="h-2.5 w-2.5 rounded-full bg-[#2a3a5e]" /><span className="h-2.5 w-2.5 rounded-full bg-[#2a3a5e]" /><span className="h-2.5 w-2.5 rounded-full bg-[#2a3a5e]" />
                 <span className="ml-3 font-mono text-xs text-dim">system messages</span>
               </div>
               <ul className="divide-y divide-line font-mono text-[.8rem] leading-relaxed">
@@ -108,17 +108,17 @@ export default function Home() {
 
       <Section className="!pt-0">
         <Reveal>
-          <div className="card relative grid items-center gap-10 overflow-hidden p-7 md:p-12 lg:grid-cols-[1.1fr_.9fr]" style={{ background: "radial-gradient(520px 300px at 100% 0%, rgba(255,110,199,.28), transparent 70%), radial-gradient(520px 300px at 0% 100%, rgba(47,230,255,.2), transparent 70%), linear-gradient(160deg, rgba(124,110,255,.22), rgba(60,120,255,.06))" }}>
+          <div className="card relative grid items-center gap-8 overflow-hidden p-7 md:p-9 lg:grid-cols-[1.1fr_.9fr]">
             <div>
-              <span className="eyebrow" style={{ color: "var(--color-pink)" }}>Recovery software</span>
-              <h2 className="h-section mt-4">Rather do it yourself? We sell the software too.</h2>
-              <p className="lead mt-5">Whatever recovery software your situation calls for, we can supply it. Tell us the problem first and we&apos;ll point you to the tool that fits, so you don&apos;t pay for one that can&apos;t solve it.</p>
+              <span className="eyebrow">Recovery software</span>
+              <h2 className="h-section mt-4">Rather do it yourself? Use our tools.</h2>
+              <p className="lead mt-5">Get the professional recovery software we work with, for $5 a day. Tell us the problem first and we&apos;ll point you to the tool that fits.</p>
               <div className="mt-8 flex flex-wrap gap-3">
-                <Link href="/software" className="btn btn-primary">Browse software<Icon name="arrow" /></Link>
+                <Link href="/software" className="btn btn-primary">See the software<Icon name="arrow" /></Link>
               </div>
             </div>
             <ul className="flex flex-wrap gap-2.5">
-              {software.map((s) => (<li key={s} className="rounded-full border border-white/20 bg-white/10 px-4 py-2 text-sm font-medium backdrop-blur">{s}</li>))}
+              {software.map((s) => (<li key={s} className="rounded-lg border border-line bg-surface px-4 py-2.5 font-mono text-sm">{s}</li>))}
             </ul>
           </div>
         </Reveal>
@@ -158,8 +158,8 @@ export default function Home() {
           {steps.map(([title, text], i) => (
             <li key={title}><Reveal delay={i * 0.07} className="h-full">
               <div className="card h-full p-6">
-                <div className="flex items-center gap-3"><span className="gradient-text text-4xl font-semibold tracking-tighter">0{i + 1}</span><span className="h-px flex-1 bg-gradient-to-r from-violet/70 to-transparent" /></div>
-                <h3 className="mt-6 text-lg font-semibold tracking-tight">{title}</h3>
+                <div className="flex items-center gap-3"><span className="font-mono text-sm text-cyan">0{i + 1}</span><span className="h-px flex-1 bg-line" /></div>
+                <h3 className="mt-4 text-lg font-semibold tracking-tight">{title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted">{text}</p>
               </div>
             </Reveal></li>

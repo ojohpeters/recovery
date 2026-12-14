@@ -5,7 +5,7 @@ import { Logo, WhatsAppIcon } from "./Icon";
 export function Footer() {
   return (
     <>
-      <footer className="mt-auto border-t border-line bg-surface">
+      <footer className="on-dark mt-auto bg-[#0b1730]">
         <div className="container-x grid gap-10 py-14 md:grid-cols-[1.4fr_1fr_1.2fr]">
           <div>
             <Link href="/" className="flex items-center gap-2.5 font-semibold tracking-tight"><Logo className="h-8 w-8" />{site.name}</Link>
@@ -14,8 +14,8 @@ export function Footer() {
           <div>
             <h2 className="font-mono text-[.7rem] uppercase tracking-[.16em] text-dim">Company</h2>
             <ul className="mt-4 grid gap-2.5 text-sm text-muted">
-              {site.nav.map((n) => (<li key={n.href}><Link href={n.href} className="hover:text-white">{n.label}</Link></li>))}
-              <li><Link href="/privacy" className="hover:text-white">Privacy &amp; security</Link></li>
+              {site.nav.map((n) => (<li key={n.href}><Link href={n.href} className="hover:text-ink">{n.label}</Link></li>))}
+              <li><Link href="/privacy" className="hover:text-ink">Privacy &amp; security</Link></li>
             </ul>
           </div>
           <div>
@@ -23,11 +23,11 @@ export function Footer() {
             <ul className="mt-4 grid gap-4 text-sm text-muted">
               {site.lines.map((l) => (
                 <li key={l.digits}>
-                  <span className="font-mono text-white">{l.display}</span>
+                  <span className="font-mono text-ink">{l.display}</span>
                   <div className="mt-1 flex gap-3">
-                    <a href={whatsapp(l.digits)} target="_blank" rel="noopener noreferrer" className="hover:text-white">WhatsApp</a>
+                    <a href={whatsapp(l.digits)} target="_blank" rel="noopener noreferrer" className="hover:text-ink">WhatsApp</a>
                     <span className="text-line">/</span>
-                    <a href={telegram(l.digits)} target="_blank" rel="noopener noreferrer" className="hover:text-white">Telegram</a>
+                    <a href={telegram(l.digits)} target="_blank" rel="noopener noreferrer" className="hover:text-ink">Telegram</a>
                   </div>
                 </li>
               ))}
@@ -42,7 +42,7 @@ export function Footer() {
         </div>
       </footer>
       <a href={primaryWhatsapp} target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp"
-        className="fixed bottom-5 right-5 z-40 grid h-14 w-14 place-items-center rounded-full bg-[#25c366] text-[#03170c] shadow-[0_12px_30px_-8px_rgba(37,195,102,.7)] transition-transform hover:scale-105">
+        className="fixed bottom-5 right-5 z-40 grid h-14 w-14 place-items-center rounded-full bg-[#128c4a] text-[#fff] shadow-[0_10px_24px_-8px_rgba(11,23,48,.5)] transition-transform hover:scale-105">
         <WhatsAppIcon className="h-7 w-7" />
       </a>
     </>
