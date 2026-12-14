@@ -50,7 +50,7 @@ export default function Home() {
       <section className="relative overflow-hidden">
         <div className="grid-bg pointer-events-none absolute inset-0" />
         <div className="glow pointer-events-none absolute inset-0" />
-        <div className="container-x relative grid items-center gap-10 pb-10 pt-10 md:pt-12 lg:grid-cols-[1.1fr_.9fr] lg:pb-12">
+        <div className="container-x relative grid items-center gap-10 pb-8 pt-10 md:pt-12 lg:grid-cols-[1.1fr_.9fr] lg:pb-10">
           <div>
             <span className="inline-flex items-center gap-2.5 rounded-full border border-line bg-[#fff] px-3.5 py-1.5 text-xs font-medium text-muted">
               <span className="h-1.5 w-1.5 rounded-full bg-ok shadow-[0_0_0_4px_rgba(52,211,153,.18)]" />
@@ -65,7 +65,7 @@ export default function Home() {
           </div>
           <HeroVisual />
         </div>
-        <div className="container-x relative pb-12">
+        <div className="container-x relative pb-8">
           <div className="grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
             {facts.map(([icon, title, text, tone]) => (
               <div key={title} className="flex items-center gap-4 bg-[#fff] p-5">

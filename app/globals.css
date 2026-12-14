@@ -118,6 +118,9 @@ select.input { appearance: none; background-image: url("data:image/svg+xml,%3Csv
 }
 }
 
+.reveal { transition: opacity .55s ease, transform .55s cubic-bezier(.2, .7, .2, 1); }
+.reveal-pending { opacity: 0; transform: translateY(14px); }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }

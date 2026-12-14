@@ -30,7 +30,7 @@ export function PageHero({ eyebrow, title, lead }: { eyebrow: string; title: str
 
 export function Section({ children, className = "", tone }: { children: ReactNode; className?: string; tone?: "alt" }) {
   return (
-    <section className={`py-12 md:py-16 ${tone === "alt" ? "section-alt" : ""} ${className}`}>
+    <section className={`py-10 md:py-14 ${tone === "alt" ? "section-alt" : ""} ${className}`}>
       <div className="container-x">{children}</div>
     </section>
   );
