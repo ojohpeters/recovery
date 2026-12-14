@@ -9,9 +9,11 @@ const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: { default: `${site.name} | Remote data recovery from your home`, template: `%s | ${site.name}` },
+  metadataBase: new URL(site.url),
+  title: { default: site.title, template: `%s | ${site.name}` },
   description: site.description,
-  openGraph: { title: site.name, description: site.description, type: "website", siteName: site.name },
+  openGraph: { title: site.title, description: site.description, type: "website", siteName: site.name, url: "/", locale: "en" },
+  twitter: { card: "summary_large_image", title: site.title, description: site.description },
 };
 
 export const viewport: Viewport = { themeColor: "#05070c" };
